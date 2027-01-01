@@ -21,9 +21,10 @@ Les images utilisées sont dans le domaine public (Wikimedia Commons).
 ### Spectre du CMB (COBE)
 
 - **Fichier local prévu** : `cobe_spectre_cmb.jpg`
+- **Image générée (recommandée)** : `imagine_images/d38e39b7-a0e9-4410-898a-acef71830a07.jpg` (labels en français)
+- **Image recherchée** : `searched_images/4yPmu.jpg` (version NASA originale)
 - **Source** : NASA/COBE Science Team (FIRAS)
 - **Lien** : https://lambda.gsfc.nasa.gov/product/cobe/cobe_images/firas_spectrum.jpg
-- **Note** : Image également générée scientifiquement (version française disponible dans le workspace)
 
 ### Carte du CMB (Planck)
 
@@ -34,6 +35,12 @@ Les images utilisées sont dans le domaine public (Wikimedia Commons).
 ### Abondances de la nucléosynthèse primordiale
 
 - **Fichier local prévu** : `bbn_abondances.jpg`
-- **Note** : Schéma généré scientifiquement (labels en français). Basé sur les résultats standards de Cyburt, Fields, Olive et al.
+- **Image générée (recommandée)** : `imagine_images/8876d78f-e761-4f46-9c32-30a2934b11bc.jpg` (labels en français)
+- **Note** : Schéma généré scientifiquement. Basé sur les résultats standards de Cyburt, Fields, Olive et al.
 
-Pour compiler le LaTeX, télécharge ou place ces fichiers dans le dossier `figures/` sous les noms indiqués.
+## Images disponibles dans le workspace
+
+- `imagine_images/` : images générées spécifiquement (recommandées, labels en français)
+- `searched_images/` : images récupérées automatiquement lors des recherches (versions originales)
+
+Pour compiler le LaTeX, copie les images recommandées dans le dossier `figures/` en les renommant selon les noms indiqués ci-dessus.
