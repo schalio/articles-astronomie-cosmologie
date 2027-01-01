@@ -1,0 +1,111 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[french]{babel}
+\usepackage{amsmath,amssymb}
+\usepackage{graphicx}
+\usepackage{geometry}
+\usepackage{hyperref}
+\usepackage{caption}
+\usepackage{subcaption}
+\usepackage{xcolor}
+\usepackage{tcolorbox}
+\usepackage{booktabs}
+
+\geometry{margin=2.5cm}
+\hypersetup{colorlinks=true, linkcolor=blue, urlcolor=blue}
+
+\title{Le Big Bang : de l'origine de l'Univers à la formation des structures\\[0.5em]
+\large Chapitre 2 -- Les preuves observationnelles du Big Bang}
+\author{Rédaction scientifique}
+\date{\today}
+
+\begin{document}
+
+\maketitle
+
+\tableofcontents
+\newpage
+
+\section{Les preuves observationnelles du Big Bang}
+
+Le modèle du Big Bang chaud est soutenu par un ensemble cohérent et indépendant de preuves observationnelles. Aucune autre théorie cosmologique n'explique simultanément l'expansion de l'Univers, le spectre thermique du fond diffus cosmologique, l'abondance des éléments légers et l'âge de l'Univers. Ce chapitre présente ces preuves de manière quantitative tout en restant accessible.
+
+\subsection{L'expansion de l'Univers}
+
+La relation de Hubble-Lemaître, établie en 1929 et confirmée depuis par des milliers de mesures, constitue la première preuve majeure. La vitesse de récession \(v\) d'une galaxie est proportionnelle à sa distance \(d\) :
+
+\[
+v = H_0 \, d \nonumber
+\]
+
+où \(H_0\) est la constante de Hubble-Lemaître. Les mesures modernes (supernovae de type Ia, baryon acoustic oscillations, lentilles gravitationnelles) donnent une valeur de \(H_0\) comprise entre 67 et 74 km s\(^{-1}\) Mpc\(^{-1}\), avec une tension persistante entre les mesures locales et les mesures du fond diffus cosmologique. Cette expansion implique que l'Univers était plus dense et plus chaud dans le passé.
+
+\begin{tcolorbox}[colback=green!5!white, colframe=green!60!black, title=Encadré -- Pourquoi l'expansion n'a pas de centre]
+Dans un Univers homogène et isotrope en expansion, chaque observateur voit les galaxies s'éloigner de lui de la même façon. Il n'existe pas de centre de l'expansion : l'espace lui-même s'étire uniformément.
+\end{tcolorbox}
+
+\subsection{Le fond diffus cosmologique (CMB)}
+
+En 1965, Arno Penzias et Robert Wilson découvrirent un rayonnement micro-onde isotrope à environ 3 K. Ce rayonnement, appelé fond diffus cosmologique (CMB), est le fossile thermique de l'Univers à l'époque de la recombinaison (environ 380 000 ans après le Big Bang).
+
+Le spectre du CMB est celui d'un corps noir presque parfait à la température \(T = 2{,}7255 \pm 0{,}0006\) K. La mission COBE (FIRAS) a mesuré ce spectre avec une précision extraordinaire : les écarts par rapport à un corps noir sont inférieurs à 50 parties par million.
+
+\begin{figure}[h]
+\centering
+\includegraphics[width=0.85\textwidth]{figures/cobe_spectre_cmb.jpg}
+\caption{Spectre du fond diffus cosmologique mesuré par COBE/FIRAS. Les points expérimentaux coïncident avec la courbe théorique d'un corps noir à 2,725 K. Source : NASA/COBE Science Team.}
+\label{fig:cobe}
+\end{figure}
+
+Les missions WMAP et Planck ont cartographié les anisotropies de température (de l'ordre de \(10^{-5}\)) qui correspondent aux fluctuations de densité primordiales. Ces cartes permettent de contraindre avec une grande précision les paramètres cosmologiques (densité de matière, constante de Hubble, etc.).
+
+\begin{figure}[h]
+\centering
+\includegraphics[width=0.9\textwidth]{figures/planck_cmb_map.jpg}
+\caption{Carte du fond diffus cosmologique réalisée par le satellite Planck (ESA). Les fluctuations de température (en microkelvin) sont les germes des structures actuelles. Source : ESA and the Planck Collaboration.}
+\label{fig:planck}
+\end{figure}
+
+\subsection{La nucléosynthèse primordiale}
+
+Quelques minutes après le Big Bang, la température et la densité étaient suffisamment élevées pour permettre la formation des noyaux légers : hydrogène, deutérium, hélium-3, hélium-4 et lithium-7. Les abondances prédites par le modèle standard de la nucléosynthèse primordiale (BBN) dépendent principalement du rapport baryon-photon \(\eta\).
+
+Les observations (quasars à grand décalage spectral pour le deutérium, régions H II pauvres en métaux pour l'hélium-4, étoiles très pauvres en métaux pour le lithium) sont en excellent accord avec les prédictions pour une valeur de \(\eta\) compatible avec celle déduite du CMB (Planck).
+
+\begin{figure}[h]
+\centering
+\includegraphics[width=0.85\textwidth]{figures/bbn_abondances.jpg}
+\caption{Abondances primordiales prédites en fonction du rapport baryon-photon \(\eta\). La bande verticale correspond à la mesure de \(\eta\) par Planck. Les observations (points) sont en accord avec les prédictions pour \(^4\)He et D.}
+\label{fig:bbn}
+\end{figure}
+
+\begin{tcolorbox}[colback=orange!5!white, colframe=orange!70!black, title=Encadré -- Le problème du lithium]
+L'abondance observée du lithium-7 est environ trois fois plus faible que la prédiction théorique. Cette « tension du lithium » est l'une des rares discordances du modèle standard ; elle pourrait être due à des processus stellaires ou à de la physique au-delà du modèle standard.
+\end{tcolorbox}
+
+\subsection{L'âge de l'Univers}
+
+L'intégration de l'équation de Friedmann avec les densités de matière et d'énergie noire mesurées donne un âge de l'Univers d'environ \(13{,}8\) milliards d'années. Cet âge est cohérent avec :
+\begin{itemize}
+\item l'âge des plus vieilles étoiles dans les amas globulaires (environ 13 milliards d'années) ;
+\item l'âge des naines blanches les plus froides ;
+\item l'âge des quasars les plus lointains observés.
+\end{itemize}
+
+\subsection{Autres indices}
+
+D'autres observations renforcent le modèle :
+\begin{itemize}
+\item l'évolution des galaxies avec le redshift (les galaxies lointaines sont plus jeunes et plus actives) ;
+\item l'existence des oscillations acoustiques baryoniques (BAO) dans la distribution des galaxies ;
+\item l'absence de galaxies plus vieilles que l'Univers lui-même.
+\end{itemize}
+
+\subsection{Synthèse}
+
+Les quatre piliers du Big Bang (expansion, CMB, nucléosynthèse primordiale et âge) forment un ensemble remarquablement cohérent. Les paramètres extraits de chacune de ces observations convergent vers les mêmes valeurs. C'est cette convergence qui confère au modèle du Big Bang chaud son statut de cadre standard de la cosmologie.
+
+Dans le chapitre suivant, nous examinerons la chronologie détaillée de l'Univers depuis l'ère de Planck jusqu'à aujourd'hui.
+
+\end{document}
